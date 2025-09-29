@@ -1,0 +1,31 @@
+name: agio_nuke
+version: 0.0.1
+label: agio Nuke
+description: |
+  Nuke package for agio platform
+icon: 'nuke/logo.png'
+tags:
+  - nuke
+
+urls:
+  source_url: "https://github.com/agio-band/agio-nuke.git"
+  home_page: ""
+  documentation: ""
+  bug_tracker: "https://github.com/agio-band/agio-nuke/issues"
+
+required_packages: []
+
+plugins:
+  # services
+  - label: Nuke Application
+    implementations:
+      - module: plugins/apps/nuke_application.py
+        label: Nuke
+
+
+#settings:
+#  local:
+#    layout: package_settings/local_layout.yml
+#    model: package_settings.local_settings.NukeSettings
+
+
