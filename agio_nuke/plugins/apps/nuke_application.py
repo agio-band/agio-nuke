@@ -1,8 +1,8 @@
 from agio_launcher.application import application
-from agio_launcher.plugins import base_application
+from agio_launcher.plugins import base_application_plugin
 
 
-class NukeApplicationPlugin(base_application.ApplicationPlugin):
+class NukeApplicationPlugin(base_application_plugin.ApplicationPlugin):
     """Main Nuke application plugin"""
     name = 'nuke_app'
     app_name = 'nuke'
