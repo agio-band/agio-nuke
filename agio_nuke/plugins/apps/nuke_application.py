@@ -19,6 +19,7 @@ class NukeApplicationPlugin(base_application_plugin.ApplicationPlugin):
 class NukeApplicationXModePlugin(NukeApplicationPlugin):
     name = 'nuke_x_app'
     app_mode = 'x'
+    app_mode_label = 'NukeX'
 
     def get_launch_args(self, app: application.AApplication, default_args: list = None) -> tuple|list|None:
         args = ['--x']
@@ -31,6 +32,7 @@ class NukeApplicationStudioModePlugin(NukeApplicationPlugin):
     """NukeX mode plugin"""
     name = 'nuke_studio_app'
     app_mode = 'studio'
+    app_mode_label = 'NukeStudio'
 
     def get_launch_args(self, app: application.AApplication, default_args: list = None) -> tuple|list|None:
         args = ['--studio']
@@ -44,3 +46,4 @@ class NukeApplicationPythonModePlugin(NukeApplicationPlugin):
     name = 'nuke_python_app'
     app_mode = 'python'
     bin_path = 'python3'
+    app_mode_label = 'Python Shell'
