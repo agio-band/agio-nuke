@@ -1,5 +1,4 @@
 name: agio_nuke
-version: 0.0.1
 label: agio Nuke
 description: |
   Nuke package for agio platform
@@ -17,7 +16,7 @@ required_packages: []
 
 plugins:
   # services
-  - label: Nuke Application
+  - label: Nuke
     implementations:
       - module: plugins/apps/nuke_application.py
         label: Nuke
